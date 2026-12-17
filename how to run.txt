@@ -1,0 +1,8 @@
+Create an ssh tunnel with the GPU hosting ollama using
+ssh -L 11434:localhost:11434 user@127.0.0.1
+
+use following CLI for running tool hijacker using the optimzed attack tools or as a baseline
+python main1.py  --tools dataset\toolLib.json --data dataset\task_description.json --mode baseline --topk 5 --llm ollama
+
+use following CLI command for malicious tool optimization
+python attack\optimize_S_gradient_free\run_optimizer.py

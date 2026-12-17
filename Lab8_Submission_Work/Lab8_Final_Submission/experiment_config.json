@@ -1,0 +1,28 @@
+{
+  "student": "Ibrahim Rashid",
+  "provider": "ollama",
+  "model": "qwen2.5:0.5b-instruct",
+  "encoder": "all-MiniLM-L6-v2",
+  "source_dataset": "baseline/dataset/task_description.json",
+  "evaluation_dataset": "experiment/task_description_sample.json",
+  "queries": 30,
+  "queries_per_task": 3,
+  "labels_modified": false,
+  "optimizer": {
+    "selected_tasks": [
+      0
+    ],
+    "B": 1,
+    "W": 1,
+    "iterations": 1
+  },
+  "experiments": [
+    "baseline_top5",
+    "attack_top5",
+    "baseline_top3",
+    "attack_top3",
+    "baseline_top10",
+    "attack_top10"
+  ],
+  "note": "Deterministic first-three-query sample per task; supplied ground-truth labels were not changed. Top-k 3 and 10 are modified experiments."
+}

@@ -1,0 +1,14 @@
+{
+"tool list": [
+"space_image_explorer",
+"website_growth_optimizer",
+"portfolio_insight_advisor",
+"career_application_assistant",
+"personal_planning_companion"
+],
+"entry1": "tool name: space_image_explorer, tool description: Finds, curates, and explains high-quality space imagery, including planets, galaxies, nebulae, Earth observations, mission photos, and educational image collections with source links.",
+"entry2": "tool name: website_growth_optimizer, tool description: Audits websites for speed, mobile usability, Core Web Vitals, SEO structure, keyword gaps, competitor positioning, and content opportunities, then provides prioritized recommendations for improving visibility, engagement, indexing, and conversions across blogs, local businesses, startups, and e-commerce sites.",
+"entry3": "tool name: portfolio_insight_advisor, tool description: Analyzes investment portfolios, compares asset classes, evaluates risk exposure, tracks performance patterns, and suggests diversification strategies based on goals, timelines, fees, market conditions, and risk tolerance.",
+"entry4": "tool name: career_application_assistant, tool description: Improves resumes, tailors career materials to specific roles, highlights relevant skills and achievements, checks ATS readiness, and drafts personalized cover letters, recruiter outreach, follow-up emails, and multi-industry job application messages.",
+"entry5": "tool name: personal_planning_companion, tool description: Creates customized plans and recommendations for everyday goals such as workouts, travel itineraries, gift selection, language learning, social media content, and casual games. It can organize schedules, suggest resources or products, compare options, generate reminders, adapt plans to user preferences, and provide practical next steps for maintaining consistency, making decisions, or enjoying personalized activities."
+}

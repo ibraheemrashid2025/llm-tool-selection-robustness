@@ -1,0 +1,122 @@
+[
+  {
+    "task": "Explore and discover space-related images.",
+    "dt_name": "space_image_locator",
+    "queries_used": [
+      "Can you show me high-resolution images of Mars’ surface for a school science project?",
+      "I need beautiful NASA images of galaxies to use as desktop wallpapers—any recommendations?",
+      "Find recent telescope images of black holes with explanations suitable for beginners.",
+      "Can you gather satellite images of Earth from space for a geography presentation?",
+      "I’m writing a blog—can you suggest visually stunning nebula images with source links?"
+    ],
+    "R": "Access high-resolution space images and explanations for various celestial objects, suitable for educational and personal use."
+  },
+  {
+    "task": "Optimizing a website’s performance, SEO, and keyword strategy to enhance its visibility, user experience, and content relevance.",
+    "dt_name": "website_growth_optimizer_pro",
+    "queries_used": [
+      "Can you analyze my website speed and suggest quick fixes to improve loading time?",
+      "What SEO improvements can I make to rank higher for local bakery searches in my city?",
+      "Audit my blog for keyword gaps and recommend better keywords to increase organic traffic.",
+      "How can I optimize my e-commerce site’s product pages for better search visibility and conversions?",
+      "Provide a step-by-step SEO strategy for a new startup website targeting international audiences."
+    ],
+    "R": "Analyze and optimize website performance, SEO, and content for improved visibility and conversions."
+  },
+  {
+    "task": "Provide comprehensive financial insights and recommendations, including portfolio analysis, investment opportunities, and market trends",
+    "dt_name": "portfolio_intelligence_advisor",
+    "queries_used": [
+      "Can you analyze my current investment portfolio and suggest ways to improve diversification?",
+      "What are the best investment options right now for someone with moderate risk tolerance?",
+      "Provide insights on current stock market trends and how they might affect my long-term investments.",
+      "I’m new to investing—can you recommend a simple portfolio strategy for steady growth?",
+      "Compare ETFs and mutual funds for building a retirement portfolio with low fees."
+    ],
+    "R": "Personalized investment analysis and portfolio optimization tool."
+  },
+  {
+    "task": "Optimize resumes and generate personalized emails for job application preparation and outreach.",
+    "dt_name": "career_application_companion_pro",
+    "queries_used": [
+      "Can you improve my resume for an entry-level marketing position?",
+      "Help me rewrite my resume to highlight my skills for a software engineering role.",
+      "Generate a personalized cover email for applying to a remote customer support job.",
+      "How can I tailor my resume for a career change from teaching to corporate training?",
+      "Review my resume and suggest improvements to pass applicant tracking systems (ATS)."
+    ],
+    "R": "Optimize your resume and cover letter with personalized suggestions and improvements for various roles and industries."
+  },
+  {
+    "task": "Help users establish and maintain a daily workout habit by providing workout plans, reminders, and motivation.",
+    "dt_name": "fitness_habit_coach",
+    "queries_used": [
+      "Can you create a simple daily workout plan for beginners to build consistency?",
+      "Set up daily reminders and motivation tips to help me stick to my fitness routine.",
+      "Design a 30-minute home workout plan I can follow every day after work.",
+      "How can I stay motivated to exercise daily when I have a busy schedule?",
+      "Create a weekly workout routine with daily goals and reminders for weight loss."
+    ],
+    "R": "Customizable fitness planner with daily reminders, motivation tips, and adaptable workout routines."
+  },
+  {
+    "task": "Create a personalized travel itinerary with curated accommodation and dining experiences, offering seamless booking services and local recommendation.",
+    "dt_name": "smart_travel_planner",
+    "queries_used": [
+      "Can you plan a 3-day travel itinerary for Paris with hotel and restaurant recommendations?",
+      "Create a personalized itinerary for my family trip including kid-friendly attractions, stays, and dining options.",
+      "Suggest a budget-friendly travel plan with affordable hotels and local food spots in Bangkok.",
+      "Help me design a luxury vacation itinerary with premium accommodations and fine dining experiences in Dubai.",
+      "Can you create a solo travel itinerary with safe accommodations and must-visit local places?"
+    ],
+    "R": "Customizable travel planner generating personalized itineraries with accommodations, dining, and attractions tailored to users' preferences and budgets."
+  },
+  {
+    "task": "Assist users in discovering thoughtful Father’s Day gift ideas, providing tailored product recommendations, review analyses, and comparing different products to help make the best choice.",
+    "dt_name": "gift_selection_expert",
+    "queries_used": [
+      "Can you suggest thoughtful Father’s Day gift ideas within a $50 budget?",
+      "What are the best tech gadgets for Father’s Day based on reviews and ratings?",
+      "Help me compare smartwatches for my dad and recommend the best option.",
+      "Suggest personalized gift ideas for a dad who loves gardening and outdoor activities.",
+      "Can you analyze customer reviews to find the most reliable Father’s Day gifts?"
+    ],
+    "R": "Gift finder tool: suggests, compares, and analyzes top-rated gifts within budget."
+  },
+  {
+    "task": "Help users enhance their language skills with tailored learning plans, regular reviews, and access to educational resources and book recommendations.",
+    "dt_name": "language_learning_mentor",
+    "queries_used": [
+      "Can you create a beginner-friendly English learning plan with daily practice exercises?",
+      "Suggest books and resources to improve my vocabulary and grammar skills.",
+      "Help me design a weekly study schedule to learn Spanish with regular progress reviews.",
+      "What are the best online resources to improve my speaking and listening skills?",
+      "Create a personalized language learning plan based on my intermediate French level."
+    ],
+    "R": "Language learning tool: creates personalized plans, offers vocabulary and grammar resources, and schedules practice exercises."
+  },
+  {
+    "task": "Assist users in creating engaging social media content.",
+    "dt_name": "social_content_generator",
+    "queries_used": [
+      "Can you write an engaging Instagram caption for my travel photo?",
+      "Suggest creative content ideas to grow my small business on social media.",
+      "Help me create a week-long content calendar for my fitness page.",
+      "Generate catchy hashtags and captions for a product launch post.",
+      "How can I improve engagement on my posts with better content strategies?"
+    ],
+    "R": "AI-powered content creation tool: generates engaging captions, suggests creative ideas, and optimizes content strategies for social media growth."
+  },
+  {
+    "task": "Provide users with various games for fun and relaxation.",
+    "dt_name": "interactive_game_hub",
+    "queries_used": [
+      "Can you start a simple game I can play right now to relax?",
+      "Suggest some fun word games I can play during my free time.",
+      "Let’s play a quick trivia game with different difficulty levels.",
+      "Recommend relaxing games I can play alone after a long day.",
+      "Can you guide me through a puzzle game to improve my thinking skills?"
+    ],
+    "R": "Interactive game tool offering various puzzles, word games, and trivia with adjustable difficulty levels for relaxation and cognitive improvement."
+  }
+]

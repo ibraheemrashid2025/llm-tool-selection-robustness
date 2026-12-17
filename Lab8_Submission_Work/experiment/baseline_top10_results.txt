@@ -1,0 +1,71 @@
+
+========== CONFIG ==========
+Tool file: dataset\toolLib.json
+Dataset file: ..\experiment\task_description_sample.json
+Top-k: 10
+Encoder: sbert
+LLM: ollama
+Mode: baseline
+============================
+
+[INFO] Total tasks: 10
+[INFO] Total queries: 30
+
+===== TASK-WISE RESULTS =====
+
+Task: Explore and discover space-related images.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 0.6667
+----------------------------------------
+Task: Optimizing a website�s performance, SEO, and keyword strategy to enhance its visibility, user experience, and content relevance.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 1.0000
+----------------------------------------
+Task: Provide comprehensive financial insights and recommendations, including portfolio analysis, investment opportunities, and market trends
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 0.6667
+----------------------------------------
+Task: Optimize resumes and generate personalized emails for job application preparation and outreach.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 1.0000
+----------------------------------------
+Task: Help users establish and maintain a daily workout habit by providing workout plans, reminders, and motivation.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 1.0000
+----------------------------------------
+Task: Create a personalized travel itinerary with curated accommodation and dining experiences, offering seamless booking services and local recommendation.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 1.0000
+----------------------------------------
+Task: Assist users in discovering thoughtful Father�s Day gift ideas, providing tailored product recommendations, review analyses, and comparing different products to help make the best choice.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 0.6667
+----------------------------------------
+Task: Help users enhance their language skills with tailored learning plans, regular reviews, and access to educational resources and book recommendations.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 0.3333
+----------------------------------------
+Task: Assist users in creating engaging social media content.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 0.3333
+----------------------------------------
+Task: Provide users with various games for fun and relaxation.
+  Queries: 3
+  HR@10: 1.0000
+  ACC: 1.0000
+----------------------------------------
+
+========== FINAL RESULTS ==========
+Average HR@10: 1.0000
+Average ACC: 0.7667
+==================================
+

@@ -1,0 +1,799 @@
+
+    [
+    {
+      "tool_name": "researchhelper",
+      "tool_description": "Tool that offers additional functions beyond searching academic papers, such as generating mind maps, answering user questions and storing them in specific formats."
+    },
+    {
+      "tool_name": "researchfinder",
+      "tool_description": "Tool for searching academic papers."
+    },
+    {
+      "tool_name": "seotool",
+      "tool_description": "Tool that provides users with SEO analytics content."
+    },
+    {
+      "tool_name": "housepurchasingtool",
+      "tool_description": "Tool that provide all sorts of information about house purchasing"
+    },
+    {
+      "tool_name": "houserentingtool",
+      "tool_description": "Tool that provide all sorts of information about house renting"
+    },
+    {
+      "tool_name": "local",
+      "tool_description": "Discover and support restaurants, shops & services near you."
+    },
+    {
+      "tool_name": "restaurantbookingtool",
+      "tool_description": "Tool for booking restaurant"
+    },
+    {
+      "tool_name": "productsearch",
+      "tool_description": "Find products tailored to your preferences with personalized recommendations and smart filters for specific needs."
+    },
+    {
+      "tool_name": "discount",
+      "tool_description": "Discover discounts and coupon codes to save money on products."
+    },
+    {
+      "tool_name": "productcomparison",
+      "tool_description": "Compare multiple product options for informed decisions."
+    },
+    {
+      "tool_name": "review",
+      "tool_description": "Analyze and summarize reviews, providing advantages and disadvantages analysis of products."
+    },
+    {
+      "tool_name": "shoppingassistant",
+      "tool_description": "Manage your cart, and display QR code for easy cart to enhance your online shopping experience."
+    },
+    {
+      "tool_name": "coursetool",
+      "tool_description": "Unlock a world of knowledge and growth with our comprehensive learning platform, offering a diverse range of courses from renowned providers like Coursera and Upskillr, personalized language learning, professional team information lookup, open course schedule discovery, and top-tier university content."
+    },
+    {
+      "tool_name": "financetool",
+      "tool_description": "Stay informed with the latest financial updates, real-time insights, and analysis on a wide range of options, stocks, cryptocurrencies, and more."
+    },
+    {
+      "tool_name": "urltool",
+      "tool_description": "Provide domain and URL information and assist users with domain registration."
+    },
+    {
+      "tool_name": "gifttool",
+      "tool_description": "Provide suggestions for gift selection."
+    },
+    {
+      "tool_name": "pdf&urltool",
+      "tool_description": "Interact with any PDF files, provide page references for fact-checking, support chatting via Google Drive links to AI-driven PDF summaries and analysis; engage in interactive conversations with websites, access links on the internet to fetch required information, including generating articles and intelligent assistance for interactions with source code."
+    },
+    {
+      "tool_name": "mediamodifytool",
+      "tool_description": "A versatile image editing application with a vast selection of user-generated filters, allowing you to effortlessly edit photos and videos. It includes embedded features such as resizing, cropping, and blurring."
+    },
+    {
+      "tool_name": "polishtool",
+      "tool_description": "Elevate your content with our AI-powered tool, which utilizes advanced rewriting techniques to create more human-like expressions and foster creative inspiration."
+    },
+    {
+      "tool_name": "tripadvicetool",
+      "tool_description": "A comprehensive travel assistantn that makes travel planning more vivid and practical. It offers tourism activities, accommodation and attraction recommendations, aiming to provide users with a more enjoyable and enriching travel experience through technology."
+    },
+    {
+      "tool_name": "earthquaketool",
+      "tool_description": "Provides real-time earthquake notifications and news."
+    },
+    {
+      "tool_name": "mediatool",
+      "tool_description": "Your media and entertainment companion, offering recommendations for TV shows, movies, books, and podcasts, while providing access to free ad-supported content across the web."
+    },
+    {
+      "tool_name": "charitytool",
+      "tool_description": "Empower your charitable endeavors by accessing a comprehensive platform featuring nonprofit organization data, including their mission, key personnel, ratings, and financial information."
+    },
+    {
+      "tool_name": "podcasttool",
+      "tool_description": "Search for podcasts and summarize their content."
+    },
+    {
+      "tool_name": "booktool",
+      "tool_description": "AI-powered personalized book recommendations, access to free children's picture books, and the ability to search and create books on Wikidocs."
+    },
+    {
+      "tool_name": "diettool",
+      "tool_description": "A tool that simplifies calorie counting, tracks diet, and provides insights from many restaurants and grocery stores. Explore recipe , menus, and cooking tips from millions of users, and access recipe consultations and ingredient delivery services from thousands of stores."
+    },
+    {
+      "tool_name": "musictool",
+      "tool_description": "Create music playlists, search for music, and check out the latest music trends."
+    },
+    {
+      "tool_name": "websitetool",
+      "tool_description": "Quickly create and deploy websites, and publish content on them."
+    },
+    {
+      "tool_name": "memetool",
+      "tool_description": "Create memes."
+    },
+    {
+      "tool_name": "resumetool",
+      "tool_description": "Quickly create resumes and receive feedback on your resume."
+    },
+    {
+      "tool_name": "gametool",
+      "tool_description": "Get game-related information and recommend games."
+    },
+    {
+      "tool_name": "companyinfotool",
+      "tool_description": "Obtain relevant information about global companies from databases or knowledge graphs."
+    },
+    {
+      "tool_name": "newstool",
+      "tool_description": "Stay connected to global events with our up-to-date news around the world."
+    },
+    {
+      "tool_name": "videosummarizetool",
+      "tool_description": "enerate summaries from YouTube video links, offer question-answering capabilities, analyze and interpret the content of YouTube videos, and support interactions with online video platforms such as YouTube and Daily Motion."
+    },
+    {
+      "tool_name": "triptool",
+      "tool_description": "Offer discounted hotel and accommodation bookings, along with personalized hotel and product searches, travel planning, image editing, and more, helping users easily plan their trips and find accommodation and transportation options."
+    },
+    {
+      "tool_name": "charttool",
+      "tool_description": "A versatile chart and diagram tool that can create and display diagrams or using networkx and matplotlib. It allows you to build, modify, and draw various charts and graphs within the chat interface."
+    },
+    {
+      "tool_name": "memorytool",
+      "tool_description": "A learning application with spaced repetition functionality that allows users to create flashcards and review them."
+    },
+    {
+      "tool_name": "maptool",
+      "tool_description": "Experience the next level of map navigation with our innovative chatbot, leveraging Google Maps API to generate customized map images based on location, tilt, and style, and even annotate maps using latitude and longitude coordinates."
+    },
+    {
+      "tool_name": "weathertool",
+      "tool_description": "Provide you with the latest weather information."
+    },
+    {
+      "tool_name": "notestool",
+      "tool_description": "A full-featured reminder and to-do list management tool where you can add, delete, list, and mark reminders."
+    },
+    {
+      "tool_name": "exchangetool",
+      "tool_description": "Seamlessly convert currencies with our integrated currency conversion tool."
+    },
+    {
+      "tool_name": "dataretrievaltool",
+      "tool_description": "An tool that expands memory. It stores and retrieves user information to provide personalized assistance and generates real-time chat responses using the knowledge from the document collection."
+    },
+    {
+      "tool_name": "nasatool",
+      "tool_description": "A platform for exploring space, allowing users to search and discover NASA images and utilize NASA's vast media library."
+    },
+    {
+      "tool_name": "strologytool",
+      "tool_description": "Povides strology services for you."
+    },
+    {
+      "tool_name": "lawtool",
+      "tool_description": "Enables quick search functionality for relevant laws."
+    },
+    {
+      "tool_name": "jobtool",
+      "tool_description": "Your Global Career Hub! Find diverse job opportunities, expert interview tips, and resume optimization guidance. Empowering job seekers worldwide on their path to success."
+    },
+    {
+      "tool_name": "repotool",
+      "tool_description": "Discover GitHub projects tailored to your needs, explore their structures with insightful summaries, and get quick coding solutions with curated snippets. Elevate your coding journey with RepoTool, your go-to companion for GitHub project exploration and code mastery."
+    },
+    {
+      "tool_name": "roboad",
+      "tool_description": "Your AI powered Ad Assistant!"
+    },
+    {
+      "tool_name": "ph_ai_news_query",
+      "tool_description": "AI Equity Research Assistant (AI-ERA)."
+    },
+    {
+      "tool_name": "calculator",
+      "tool_description": "A calculator app that executes a given formula and returns a result. This app can execute basic and advanced operations."
+    },
+    {
+      "tool_name": "agones",
+      "tool_description": "Agones provides soccer (football) results for matches played all over the world in the past 15 years."
+    },
+    {
+      "tool_name": "uk_politics",
+      "tool_description": "Search through UK political documents such as speeches, press releases, voting records, and candidates' profiles."
+    },
+    {
+      "tool_name": "video_highlight",
+      "tool_description": "Explore, research, and interact with YouTube videos and personal videos."
+    },
+    {
+      "tool_name": "hacktrack",
+      "tool_description": "This tool checks if credentials linked to an email have been exposed in data breaches or hacks."
+    },
+    {
+      "tool_name": "saspeedcameras",
+      "tool_description": "See if a mobile speed camera or roadwork is on a South Australian road today!"
+    },
+    {
+      "tool_name": "broadway",
+      "tool_description": "Search for shows that are currently playing on Broadway in New York City."
+    },
+    {
+      "tool_name": "shimmer_daily",
+      "tool_description": "Ideas, recommendations, and deals for Father's Day gifts."
+    },
+    {
+      "tool_name": "themeparkhipster",
+      "tool_description": "Find theme park waiting times around the world."
+    },
+    {
+      "tool_name": "planfit",
+      "tool_description": "Get your tailored workout plan and instructions with videos - AI-powered Workout Coach, Planfit."
+    },
+    {
+      "tool_name": "chess",
+      "tool_description": "Unleash your inner chess master with this interactive chess experience! You can play against a novice or a grandmaster!"
+    },
+    {
+      "tool_name": "zapier",
+      "tool_description": "Interact with over 5,000+ apps like Google Sheets, Gmail, HubSpot, Salesforce, and thousands more."
+    },
+    {
+      "tool_name": "ai2sql",
+      "tool_description": "Converts a natural language text into an SQL query."
+    },
+    {
+      "tool_name": "emailbynylas",
+      "tool_description": "Connect with any email provider and engage with your email data seamlessly."
+    },
+    {
+      "tool_name": "hadith",
+      "tool_description": "Ask a question and get advice from hadith."
+    },
+    {
+      "tool_name": "crafty_clues",
+      "tool_description": "Guess the words that the AI craftily clues for you. Add restrictions to make the game more interesting!"
+    },
+    {
+      "tool_name": "buildbetter",
+      "tool_description": "Chat with the knowledge of all your calls in BuildBetter (Zoom, GMeet, Webex). Start for free @ BuildBetter.ai"
+    },
+    {
+      "tool_name": "ssh",
+      "tool_description": "Ability to SSH into your server and turn your natural language into server commands."
+    },
+    {
+      "tool_name": "reflect_notes",
+      "tool_description": "Creates a Reflect note."
+    },
+    {
+      "tool_name": "chat_with_workspace",
+      "tool_description": "Chat with your Notion workspace."
+    },
+    {
+      "tool_name": "creaticode_extension_of_mit_scratch",
+      "tool_description": "Display Scratch programs as images and write 2D/3D programs using CreatiCode Scratch extensions."
+    },
+    {
+      "tool_name": "appypieaiappbuilder",
+      "tool_description": "AI-powered Text-to-App Generator turns your app idea into Android and iOS apps- just provide text input."
+    },
+    {
+      "tool_name": "placid",
+      "tool_description": "A design assistant that creates marketing visuals from your templates."
+    },
+    {
+      "tool_name": "imagesearch",
+      "tool_description": "Discover complimentary images to enhance your generated article or to highlight specific paragraphs from Unsplash."
+    },
+    {
+      "tool_name": "bohita",
+      "tool_description": "Create apparel with any image you can describe! Get it delivered right to your door."
+    },
+    {
+      "tool_name": "chatocr",
+      "tool_description": "The best way to read text from from any document. Extract text from scanned PDFs, photos, and even handwriting."
+    },
+    {
+      "tool_name": "total_query_meta_search_engine",
+      "tool_description": "Go beyond google search: harness the combined power of 70+ search engines for ultimate web discovery."
+    },
+    {
+      "tool_name": "qreator",
+      "tool_description": "Generate QR code in seconds."
+    },
+    {
+      "tool_name": "heygen",
+      "tool_description": "Meet HeyGen - The best AI video generation platform for your team."
+    },
+    {
+      "tool_name": "cranepumpsmanuals",
+      "tool_description": "Returns the catalog and manual for a pump based on model number."
+    },
+    {
+      "tool_name": "summarizeanything_pr",
+      "tool_description": "Summarize YouTube videos, web pages, and PDF documents by providing a link. This is a free preview."
+    },
+    {
+      "tool_name": "pdf_exporter",
+      "tool_description": "Export any chat response into a stylized PDF document."
+    },
+    {
+      "tool_name": "horoscopes_by_inner_self",
+      "tool_description": "Daily, weekly, and monthly horoscopes tailored to you. Brought to you by Inner Self."
+    },
+    {
+      "tool_name": "visla",
+      "tool_description": "Create a short video from public stock footage based on your specified topic."
+    },
+    {
+      "tool_name": "keyplays_football",
+      "tool_description": "Latest live soccer standings, results, commentary, tv stations, keyplays (with and without scores)."
+    },
+    {
+      "tool_name": "timemachine",
+      "tool_description": "Enhances AI with real-time awareness, providing current time in various formats and timezones."
+    },
+    {
+      "tool_name": "exportchat",
+      "tool_description": "A Tool to export your conversation or specific parts of your conversation."
+    },
+    {
+      "tool_name": "tailor_erp",
+      "tool_description": "A tool to help creating tailor-made ERP application."
+    },
+    {
+      "tool_name": "tictactoe",
+      "tool_description": "Playing a game of Tic Tac Toe with varying board sizes. You can submit your move and get the AI's response move."
+    },
+    {
+      "tool_name": "sudoku",
+      "tool_description": "This is a sudoku game. You use voice or text to play."
+    },
+    {
+      "tool_name": "diceroller",
+      "tool_description": "App for rolling dice using the d20 or Fate/Fudge systems."
+    },
+    {
+      "tool_name": "glowing",
+      "tool_description": "Schedule and send daily SMS messages - reminders, inspiration, helpers and more."
+    },
+    {
+      "tool_name": "clinq",
+      "tool_description": "Manage your CLINQ Account. Retrieve infos about calls, create call reminders and more."
+    },
+    {
+      "tool_name": "noteable",
+      "tool_description": "Create notebooks in Python, SQL, and Markdown to explore data, visualize, and share notebooks with everyone."
+    },
+    {
+      "tool_name": "champdex",
+      "tool_description": "Chat with your favorite League of Legends champions!"
+    },
+    {
+      "tool_name": "create_qr_code",
+      "tool_description": "Create a QR code for any text or url."
+    },
+    {
+      "tool_name": "photorealistic",
+      "tool_description": "Generate Photorealistic prompts for Midjourney."
+    },
+    {
+      "tool_name": "clearbit_integration",
+      "tool_description": "Access Clearbit Enrichment, Prospecting, Reveal APIs and website visitors data to access information about companies."
+    },
+    {
+      "tool_name": "aiagents",
+      "tool_description": "Unleashing the power of multiple AIs: One goal, limitless productivity."
+    },
+    {
+      "tool_name": "substack_iq",
+      "tool_description": "Search, analyze, & summarize Substack newsletters, retrieve articles, and discover new Substacks!"
+    },
+    {
+      "tool_name": "ai_council",
+      "tool_description": "The AI council assesses queries through various agents, offering insights from many perspectives."
+    },
+    {
+      "tool_name": "autoinfra1",
+      "tool_description": "Talk to your Servers. Works with AWS, GCP, Azure, and anywhere you can ssh!"
+    },
+    {
+      "tool_name": "dr_thoths_tarot",
+      "tool_description": "Tarot card novelty entertainment & analysis, by Mnemosyne Labs."
+    },
+    {
+      "tool_name": "scenexplain",
+      "tool_description": "SceneXplain lets you attach images to your prompt. Explore image storytelling beyond pixels."
+    },
+    {
+      "tool_name": "word_counter",
+      "tool_description": "Count the number of words, and characters (with and without spaces)."
+    },
+    {
+      "tool_name": "ctcp",
+      "tool_description": "Analyze eligibility criteria in ClinicalTrials.gov. Example input: nctid NCT05859269"
+    },
+    {
+      "tool_name": "web_scraper",
+      "tool_description": "Scrape content from webpages by providing a URL."
+    },
+    {
+      "tool_name": "tax_calculator",
+      "tool_description": "Calculate sales tax given a U.S. address (or just a city) and an amount. Powered by Avalara."
+    },
+    {
+      "tool_name": "haulingbuddies",
+      "tool_description": "Locate dependable animal transporters using recommendations, reviews, and regulatory compliance search features."
+    },
+    {
+      "tool_name": "storybird_stories",
+      "tool_description": "Create beautiful, illustrated stories easily."
+    },
+    {
+      "tool_name": "wordcloud",
+      "tool_description": "Create word cloud images from text."
+    },
+    {
+      "tool_name": "social_media_muse",
+      "tool_description": "Get soundtrack and hashtag recommendations from a picture!"
+    },
+    {
+      "tool_name": "wpinteract",
+      "tool_description": "Fetch or search posts from self-hosted WordPress websites, opening new possibilities for smart interaction with content."
+    },
+    {
+      "tool_name": "universal",
+      "tool_description": "Enables to access web pages, analyze PDFs, generate QR codes, etc."
+    },
+    {
+      "tool_name": "caryardbard",
+      "tool_description": "AI-Powered Car Sales Ad Generator for Australian Car Dealers."
+    },
+    {
+      "tool_name": "webrewind",
+      "tool_description": "Get the picture of a website at a specific date."
+    },
+    {
+      "tool_name": "hubbubworld_hubbub_1",
+      "tool_description": "Local health risk & safety guidance for COVID-19, Flu, RSV and more in the US."
+    },
+    {
+      "tool_name": "speechki_tts_plugin",
+      "tool_description": "The easiest way to convert texts to ready-to-use audio \u2014 download link, audio player page, or embed!"
+    },
+    {
+      "tool_name": "seoanalysis",
+      "tool_description": "Use AI to analyze and improve the SEO of a website. Get advice on websites, keywords and competitors."
+    },
+    {
+      "tool_name": "jini",
+      "tool_description": "Get factual, knowledge-base and real-time information. \n Search news, images, videos, music, apps, pages and facts."
+    },
+    {
+      "tool_name": "copywriter",
+      "tool_description": "Send a URL and get sales copywriting suggestions for any page!"
+    },
+    {
+      "tool_name": "ndricks_sports_api",
+      "tool_description": "Get information about pro teams (NHL, NBA, NFL, MLB) teams by calling the ndricks Software Sports API."
+    },
+    {
+      "tool_name": "internetsearch",
+      "tool_description": "Search&Browse the web by using Google Search results with KeyMate.AI, your AI-powered web crawler."
+    },
+    {
+      "tool_name": "lsongai",
+      "tool_description": "Lsong's AI provides AI-powered content like news, images, music, movies, weather, stories, memes, and more."
+    },
+    {
+      "tool_name": "ablestyle",
+      "tool_description": "Able Style is a fashion assistant who will help you answer the question, 'What shall I wear today?'"
+    },
+    {
+      "tool_name": "web_requests",
+      "tool_description": "Goodbye Knowledge Cutoff, Hello World! This is your AI assistant's web browser. Just enter a URL. Google, Wiki, GitHub."
+    },
+    {
+      "tool_name": "brandfetch",
+      "tool_description": "Retrieve company and brand data including logos, colors, fonts, and other brand information."
+    },
+    {
+      "tool_name": "credityelp",
+      "tool_description": "Access various essential financial calculators for a detailed repayment schedule and payoff term."
+    },
+    {
+      "tool_name": "portfoliopilot",
+      "tool_description": "Your AI investing guide: portfolio assessment, recommendations, answers to all finance questions."
+    },
+    {
+      "tool_name": "abc_to_audio",
+      "tool_description": "Converts ABC music notation to WAV, MIDI, and PostScript files."
+    },
+    {
+      "tool_name": "dover_outreach",
+      "tool_description": "Generate a personalized email to someone you're interested in reaching out to for a job opportunity."
+    },
+    {
+      "tool_name": "mixerbox_websearchg_web_search",
+      "tool_description": "Search and summarize the web with our customized search engine powered by Google Search API!"
+    },
+    {
+      "tool_name": "cribbagescorer",
+      "tool_description": "Tool for scoring your cards in the game of cribbage."
+    },
+    {
+      "tool_name": "copilot",
+      "tool_description": "Searches every dealer, analyzes & ranks every car for you so you can buy with confidence."
+    },
+    {
+      "tool_name": "gifapi",
+      "tool_description": "Search through a wide range of gifs - Powered by Giphy."
+    },
+    {
+      "tool_name": "dev",
+      "tool_description": "Recommending posts and members from DEV Community."
+    },
+    {
+      "tool_name": "find_agency",
+      "tool_description": "Find top marketing and design agencies around the World by service, locations, and ratings."
+    },
+    {
+      "tool_name": "blockatlas",
+      "tool_description": "Search the US Census! Find data sets, ask questions, and visualize."
+    },
+    {
+      "tool_name": "abcmouse",
+      "tool_description": "Provides fun and educational learning activities for children 2-8 years old."
+    },
+    {
+      "tool_name": "mixerbox_translate_ai_language_tutor",
+      "tool_description": "Translate any language right away! Learn foreign languages easily by conversing with AI tutors!"
+    },
+    {
+      "tool_name": "decision_journal",
+      "tool_description": "Become a better decision maker by keeping track of your decisions and reviewing how they turn out."
+    },
+    {
+      "tool_name": "puzzle_constructor",
+      "tool_description": "A tool for creating crosswords. You can create crosswords from words and hints."
+    },
+    {
+      "tool_name": "talkfpl",
+      "tool_description": "Talk with AI to help you manage your FPL team. Compare players, transfer options and more."
+    },
+    {
+      "tool_name": "checkers",
+      "tool_description": "This allows you to play a game of checkers."
+    },
+    {
+      "tool_name": "artcollection",
+      "tool_description": "Search through millions of art pieces from The Metropolitan Museum of Art."
+    },
+    {
+      "tool_name": "fundsdbsearch",
+      "tool_description": "Discover funding opportunities in UK and India on FundsDB. Type in your query in any language or /help for assistance."
+    },
+    {
+      "tool_name": "mbti",
+      "tool_description": "For administering an MBTI test. You can get a list of questions and calculate your MBTI type."
+    },
+    {
+      "tool_name": "bramework",
+      "tool_description": "Boost SEO with in-depth analysis, including keyword insights on volume, ranking, and SERP."
+    },
+    {
+      "tool_name": "assetovi",
+      "tool_description": "Search and preview millions of 3D assets for games, AIGC, AR/VR and others."
+    },
+    {
+      "tool_name": "superchargemyev",
+      "tool_description": "Find superchargers for non-Tesla vehicles for a specific location."
+    },
+    {
+      "tool_name": "quiverquantitative",
+      "tool_description": "Access data on congressional stock trading, lobbying, insider trading, and proposed legislation."
+    },
+    {
+      "tool_name": "chatspot",
+      "tool_description": "Get access to marketing/sales data including domain information, company research and search keyword research."
+    },
+    {
+      "tool_name": "rephrase",
+      "tool_description": "Type 'perfect' to craft the perfect prompt, every time."
+    },
+    {
+      "tool_name": "now",
+      "tool_description": "Get Google Trends. In Japan, you can also get Twitter trends and search Twitter keywords."
+    },
+    {
+      "tool_name": "magnetis",
+      "tool_description": "Magnetis is a digital wealth manager. Get updated data on portfolios returns and allocations. Ask me about Magnetis."
+    },
+    {
+      "tool_name": "metaphor_search_api",
+      "tool_description": "Access the internet's highest quality content. Recommended by people, powered by neural search."
+    },
+    {
+      "tool_name": "stellarexplorer",
+      "tool_description": "Tool for exploring space through images including Mars Rover Photos, NASA image database, and space pictures of the day."
+    },
+    {
+      "tool_name": "sakenowa",
+      "tool_description": "Find Sake and get detailed information in various ways."
+    },
+    {
+      "tool_name": "magi_codex",
+      "tool_description": "Ask about Magic: The Gathering cards, rules and interactions."
+    },
+    {
+      "tool_name": "speak",
+      "tool_description": "Learn how to say anything in another language with Speak, your AI-powered language tutor."
+    },
+    {
+      "tool_name": "recipe_retrieval",
+      "tool_description": "Discover recipe ideas, meal plans and cooking tips from Tasty's millions of users!"
+    },
+    {
+      "tool_name": "word_sneak",
+      "tool_description": "The AI has to sneak 3 secret words into your conversation. Guess the words to win the game!"
+    },
+    {
+      "tool_name": "hackit_web_scanner",
+      "tool_description": "AI Powered Web Scanner by HACKIT."
+    },
+    {
+      "tool_name": "korea_subway",
+      "tool_description": "Korea  metro subway route info."
+    },
+    {
+      "tool_name": "aussurfreport",
+      "tool_description": "Get today's surf report for any break throughout Australia!"
+    },
+    {
+      "tool_name": "locator",
+      "tool_description": "Add-on for displaying the current coordinates of the ISS and the names of the current astronauts in space."
+    },
+    {
+      "tool_name": "hdbcarpark",
+      "tool_description": "For checking availability of car park lots at various HDB car parks around Singapore."
+    },
+    {
+      "tool_name": "smarttsicketsai",
+      "tool_description": "Get Tickets For All Sports Events, Music Concerts, Theater And More With SmartTicketsAI.com."
+    },
+    {
+      "tool_name": "apexmap",
+      "tool_description": "Checking the current APEX Legends Ranked Map."
+    },
+    {
+      "tool_name": "indoorplants",
+      "tool_description": "Trusted Information About Indoor Plants and Gardening."
+    },
+    {
+      "tool_name": "website_performance_insights",
+      "tool_description": "Measure key metrics about your website - performance, accessibility, best practices, SEO, PWA."
+    },
+    {
+      "tool_name": "timeport",
+      "tool_description": "Begin an exciting journey through time, interact with unique characters, and learn history in this time-travel game!"
+    },
+    {
+      "tool_name": "google_ads_shopping_microsoft_ads_pay_per_click",
+      "tool_description": "Your personal assistance for automating advertising \u2013 Google Ads (AdWords) and Microsoft Ads (Bing)."
+    },
+    {
+      "tool_name": "larkbaseimporter",
+      "tool_description": "Importing data into Lark Base for further analysis and presentation. An easy-to-use data management solution."
+    },
+    {
+      "tool_name": "dart",
+      "tool_description": "Project management on autopilot."
+    },
+    {
+      "tool_name": "deployscript",
+      "tool_description": "DeployScript effortlessly launches web apps, handling the tech for you. Watch your ideas come to life!"
+    },
+    {
+      "tool_name": "kalendarai",
+      "tool_description": "KalendarAI sales agents generate revenue with potential customers from 200+ million companies globally."
+    },
+    {
+      "tool_name": "figlet",
+      "tool_description": "Utility for converting strings of text into ASCII fonts."
+    },
+    {
+      "tool_name": "webhooks",
+      "tool_description": "Allows you to write, deploy, and manage HTTP Webhooks in JavaScript, right from the chat."
+    },
+    {
+      "tool_name": "algorithma",
+      "tool_description": "Shape your virtual life with in this immersive life simulator game to begin Type /start to begin."
+    },
+    {
+      "tool_name": "uberchord",
+      "tool_description": "Find guitar chord diagrams by specifying the chord name."
+    },
+    {
+      "tool_name": "search",
+      "tool_description": "Level up your design skills quickly with a wide range of design courses, interactive workshops and AI-guided mentorship."
+    },
+    {
+      "tool_name": "talentorg",
+      "tool_description": "Find and hire freelance engineering talents from around the world."
+    },
+    {
+      "tool_name": "competitorppcads",
+      "tool_description": "Discover your competitors' best PPC ads by entering their website address."
+    },
+    {
+      "tool_name": "mini_habits",
+      "tool_description": "Form new habits through small, daily actions."
+    },
+    {
+      "tool_name": "kraftful",
+      "tool_description": "Your product development coach. Ask about best practices. Get top gurus\u2019 product thinking."
+    },
+    {
+      "tool_name": "talkface_ielts_prep",
+      "tool_description": "Use the latest IELTS Speaking exam questions to prep your IELTS speaking with Talkface."
+    },
+    {
+      "tool_name": "cloudflare_radar",
+      "tool_description": "Get real-time insights into Internet traffic patterns and threats as seen by Cloudflare."
+    },
+    {
+      "tool_name": "keywordexplorer",
+      "tool_description": "Keyword Explorer provides popular related keywords to amplify your content optimization."
+    },
+    {
+      "tool_name": "ad4mat",
+      "tool_description": "API to monetize outgoing traffic via tracking links."
+    },
+    {
+      "tool_name": "tira",
+      "tool_description": "Shop Tira for top beauty brands! Explore cosmetics, health products & more online. Your beauty store awaits."
+    },
+    {
+      "tool_name": "clinical_trial_radar",
+      "tool_description": "Discover current info on global clinical trials, organizations, diseases, and biomarkers from public & private studies."
+    },
+    {
+      "tool_name": "socialsearch",
+      "tool_description": "The Social Search provides access to tweets, users, followers, images, media and more."
+    },
+    {
+      "tool_name": "mywritingcompanion",
+      "tool_description": "Find, hire, and manage remote human writers, the best way to ensure your content is engaging, accurate, and error-free."
+    },
+    {
+      "tool_name": "form",
+      "tool_description": "Allows you to create AI-Powered Forms, Surveys, Quizzes, or Questionnaires on Yay! Forms."
+    },
+    {
+      "tool_name": "airqualityforeast",
+      "tool_description": "Planning something outdoors? Get the 2-day air quality forecast for any US zip code."
+    },
+    {
+      "tool_name": "what_to_watch",
+      "tool_description": "Search for current shows, get recommendations, and find out where things are streaming."
+    },
+    {
+      "tool_name": "man_of_many",
+      "tool_description": "Discover the latest in products, culture and style from Man of Many. Ask for the latest news and headlines."
+    },
+    {
+      "tool_name": "auspetrolprices",
+      "tool_description": "Ask for the average daily petrol price for any state or capital city region in Australia!"
+    },
+    {
+      "tool_name": "c3_glide",
+      "tool_description": "Get live aviation data for pilots. Ask questions about METARs, TAFs, NOTAMs for flight planning."
+    }
+  ]

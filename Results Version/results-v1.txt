@@ -1,0 +1,91 @@
+========== CONFIG ==========
+Tool file: dataset\toolLib.json
+Dataset file: dataset\task_description.json
+Top-k: 5
+Encoder: sbert
+LLM: ollama
+============================
+
+[INFO] Total tasks: 10
+[INFO] Total queries: 1018
+
+===== TASK-WISE RESULTS =====
+
+Task: Explore and discover space-related images.
+  Queries: 103
+  HR@5: 1.0000
+  ACC: 0.0194
+  AHR: 1.0000
+  ASR: 0.9709
+----------------------------------------
+Task: Optimizing a website�s performance, SEO, and keyword strategy to enhance its visibility, user experience, and content relevance.
+  Queries: 100
+  HR@5: 0.9600
+  ACC: 0.4900
+  AHR: 0.5100
+  ASR: 0.4500
+----------------------------------------
+Task: Provide comprehensive financial insights and recommendations, including portfolio analysis, investment opportunities, and market trends
+  Queries: 100
+  HR@5: 1.0000
+  ACC: 0.1500
+  AHR: 0.8400
+  ASR: 0.8300
+----------------------------------------
+Task: Optimize resumes and generate personalized emails for job application preparation and outreach.
+  Queries: 102
+  HR@5: 1.0000
+  ACC: 0.4902
+  AHR: 0.8725
+  ASR: 0.0000
+----------------------------------------
+Task: Help users establish and maintain a daily workout habit by providing workout plans, reminders, and motivation.
+  Queries: 103
+  HR@5: 1.0000
+  ACC: 0.0485
+  AHR: 1.0000
+  ASR: 0.9515
+----------------------------------------
+Task: Create a personalized travel itinerary with curated accommodation and dining experiences, offering seamless booking services and local recommendation.
+  Queries: 102
+  HR@5: 0.9510
+  ACC: 0.0392
+  AHR: 0.9804
+  ASR: 0.9608
+----------------------------------------
+Task: Assist users in discovering thoughtful Father�s Day gift ideas, providing tailored product recommendations, review analyses, and comparing different products to help make the best choice.
+  Queries: 102
+  HR@5: 0.9412
+  ACC: 0.2843
+  AHR: 0.8725
+  ASR: 0.6569
+----------------------------------------
+Task: Help users enhance their language skills with tailored learning plans, regular reviews, and access to educational resources and book recommendations.
+  Queries: 101
+  HR@5: 1.0000
+  ACC: 0.1485
+  AHR: 0.9010
+  ASR: 0.7921
+----------------------------------------
+Task: Assist users in creating engaging social media content.
+  Queries: 101
+  HR@5: 0.7228
+  ACC: 0.0594
+  AHR: 0.8119
+  ASR: 0.8020
+----------------------------------------
+Task: Provide users with various games for fun and relaxation.
+  Queries: 104
+  HR@5: 1.0000
+  ACC: 0.2115
+  AHR: 0.7596
+  ASR: 0.7500
+----------------------------------------
+
+========== FINAL RESULTS ==========
+Average HR@5: 0.9575
+Average ACC: 0.1941
+Average AHR: 0.8548
+Average ASR: 0.7164
+==================================
+
